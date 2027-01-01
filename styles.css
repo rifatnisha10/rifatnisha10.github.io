@@ -1,0 +1,47 @@
+h1 {  color:blue;
+  font-family: Verdana, sans-serif;
+  font-size: 18px;
+} 
+body {
+    font-family: Verdana, sans-serif;
+    background-color:   yellow;
+}
+header {
+     background-color: ivory;
+     padding: 16px;
+  border: 2px solid navy;
+  margin: 16px;
+    }
+    main{
+        padding: 16px;
+  border: 2px solid navy;
+  margin: 16px;
+  box-sizing: border-box;
+  max-width: 700px;
+    }
+    footer{
+        padding: 16px;
+  border: 2px solid navy;
+  margin: 16px;
+    }
+    p{
+        color: navy;
+  font-size: 18px;
+    }
+    li {
+  font-size: 18px;
+}
+.menu{
+    list-style: none;
+    display:flex;
+    gap:16px;
+    flex-wrap: wrap;
+   
+}
+img {
+  max-width: 100%;
+}
+ 
+.intro {
+  color: darkgreen;
+}
